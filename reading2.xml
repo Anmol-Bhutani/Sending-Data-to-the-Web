@@ -1,0 +1,332 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<channel>
+  <id type="integer">2625140</id>
+  <name>Task 2.1P</name>
+  <latitude type="decimal">0.0</latitude>
+  <longitude type="decimal">0.0</longitude>
+  <field1>Temprature</field1>
+  <field2>Humidity</field2>
+  <created-at type="dateTime">2024-08-13T09:08:38Z</created-at>
+  <updated-at type="dateTime">2024-08-13T09:08:38Z</updated-at>
+  <last-entry-id type="integer">53</last-entry-id>
+  <feeds type="array">
+    <feed>
+      <created-at type="dateTime">2024-08-13T09:40:49Z</created-at>
+      <entry-id type="integer">1</entry-id>
+      <field1>3.80000</field1>
+      <field2>1.00000</field2>
+    </feed>
+    <feed>
+      <created-at type="dateTime">2024-08-13T09:41:05Z</created-at>
+      <entry-id type="integer">2</entry-id>
+      <field1>4.40000</field1>
+      <field2>1.00000</field2>
+    </feed>
+    <feed>
+      <created-at type="dateTime">2024-08-13T09:41:22Z</created-at>
+      <entry-id type="integer">3</entry-id>
+      <field1>4.40000</field1>
+      <field2>1.00000</field2>
+    </feed>
+    <feed>
+      <created-at type="dateTime">2024-08-13T09:46:24Z</created-at>
+      <entry-id type="integer">4</entry-id>
+      <field1>27.10000</field1>
+      <field2>1.70000</field2>
+    </feed>
+    <feed>
+      <created-at type="dateTime">2024-08-13T09:46:40Z</created-at>
+      <entry-id type="integer">5</entry-id>
+      <field1>5.30000</field1>
+      <field2>1.10000</field2>
+    </feed>
+    <feed>
+      <created-at type="dateTime">2024-08-13T09:46:56Z</created-at>
+      <entry-id type="integer">6</entry-id>
+      <field1>8.20000</field1>
+      <field2>1.10000</field2>
+    </feed>
+    <feed>
+      <created-at type="dateTime">2024-08-13T09:47:12Z</created-at>
+      <entry-id type="integer">7</entry-id>
+      <field1>5.30000</field1>
+      <field2>1.10000</field2>
+    </feed>
+    <feed>
+      <created-at type="dateTime">2024-08-13T09:47:29Z</created-at>
+      <entry-id type="integer">8</entry-id>
+      <field1>6.90000</field1>
+      <field2>1.20000</field2>
+    </feed>
+    <feed>
+      <created-at type="dateTime">2024-08-13T09:47:45Z</created-at>
+      <entry-id type="integer">9</entry-id>
+      <field1>15.70000</field1>
+      <field2>1.40000</field2>
+    </feed>
+    <feed>
+      <created-at type="dateTime">2024-08-13T09:48:02Z</created-at>
+      <entry-id type="integer">10</entry-id>
+      <field1>4.70000</field1>
+      <field2>1.40000</field2>
+    </feed>
+    <feed>
+      <created-at type="dateTime">2024-08-13T09:48:18Z</created-at>
+      <entry-id type="integer">11</entry-id>
+      <field1>4.70000</field1>
+      <field2>1.20000</field2>
+    </feed>
+    <feed>
+      <created-at type="dateTime">2024-08-13T09:48:34Z</created-at>
+      <entry-id type="integer">12</entry-id>
+      <field1>5.00000</field1>
+      <field2>1.20000</field2>
+    </feed>
+    <feed>
+      <created-at type="dateTime">2024-08-13T09:48:52Z</created-at>
+      <entry-id type="integer">13</entry-id>
+      <field1>5.20000</field1>
+      <field2>1.10000</field2>
+    </feed>
+    <feed>
+      <created-at type="dateTime">2024-08-13T09:49:09Z</created-at>
+      <entry-id type="integer">14</entry-id>
+      <field1>5.30000</field1>
+      <field2>1.10000</field2>
+    </feed>
+    <feed>
+      <created-at type="dateTime">2024-08-13T09:49:26Z</created-at>
+      <entry-id type="integer">15</entry-id>
+      <field1>5.50000</field1>
+      <field2>1.10000</field2>
+    </feed>
+    <feed>
+      <created-at type="dateTime">2024-08-13T09:49:43Z</created-at>
+      <entry-id type="integer">16</entry-id>
+      <field1>5.70000</field1>
+      <field2>1.10000</field2>
+    </feed>
+    <feed>
+      <created-at type="dateTime">2024-08-13T09:49:59Z</created-at>
+      <entry-id type="integer">17</entry-id>
+      <field1>15.90000</field1>
+      <field2>1.40000</field2>
+    </feed>
+    <feed>
+      <created-at type="dateTime">2024-08-13T09:50:16Z</created-at>
+      <entry-id type="integer">18</entry-id>
+      <field1>5.50000</field1>
+      <field2>1.20000</field2>
+    </feed>
+    <feed>
+      <created-at type="dateTime">2024-08-13T09:50:32Z</created-at>
+      <entry-id type="integer">19</entry-id>
+      <field1>5.60000</field1>
+      <field2>1.20000</field2>
+    </feed>
+    <feed>
+      <created-at type="dateTime">2024-08-13T09:50:49Z</created-at>
+      <entry-id type="integer">20</entry-id>
+      <field1>5.50000</field1>
+      <field2>1.10000</field2>
+    </feed>
+    <feed>
+      <created-at type="dateTime">2024-08-13T09:51:05Z</created-at>
+      <entry-id type="integer">21</entry-id>
+      <field1>26.10000</field1>
+      <field2>1.20000</field2>
+    </feed>
+    <feed>
+      <created-at type="dateTime">2024-08-13T09:51:22Z</created-at>
+      <entry-id type="integer">22</entry-id>
+      <field1>5.50000</field1>
+      <field2>1.40000</field2>
+    </feed>
+    <feed>
+      <created-at type="dateTime">2024-08-13T09:51:38Z</created-at>
+      <entry-id type="integer">23</entry-id>
+      <field1>5.50000</field1>
+      <field2>1.40000</field2>
+    </feed>
+    <feed>
+      <created-at type="dateTime">2024-08-13T09:51:55Z</created-at>
+      <entry-id type="integer">24</entry-id>
+      <field1>5.30000</field1>
+      <field2>1.30000</field2>
+    </feed>
+    <feed>
+      <created-at type="dateTime">2024-08-13T09:52:11Z</created-at>
+      <entry-id type="integer">25</entry-id>
+      <field1>5.30000</field1>
+      <field2>1.20000</field2>
+    </feed>
+    <feed>
+      <created-at type="dateTime">2024-08-13T09:52:27Z</created-at>
+      <entry-id type="integer">26</entry-id>
+      <field1>5.60000</field1>
+      <field2>1.20000</field2>
+    </feed>
+    <feed>
+      <created-at type="dateTime">2024-08-13T09:52:44Z</created-at>
+      <entry-id type="integer">27</entry-id>
+      <field1>5.70000</field1>
+      <field2>1.20000</field2>
+    </feed>
+    <feed>
+      <created-at type="dateTime">2024-08-13T09:53:00Z</created-at>
+      <entry-id type="integer">28</entry-id>
+      <field1>5.80000</field1>
+      <field2>1.10000</field2>
+    </feed>
+    <feed>
+      <created-at type="dateTime">2024-08-13T09:53:17Z</created-at>
+      <entry-id type="integer">29</entry-id>
+      <field1>6.00000</field1>
+      <field2>1.20000</field2>
+    </feed>
+    <feed>
+      <created-at type="dateTime">2024-08-13T09:53:33Z</created-at>
+      <entry-id type="integer">30</entry-id>
+      <field1>6.20000</field1>
+      <field2>1.20000</field2>
+    </feed>
+    <feed>
+      <created-at type="dateTime">2024-08-13T09:53:50Z</created-at>
+      <entry-id type="integer">31</entry-id>
+      <field1>6.30000</field1>
+      <field2>1.20000</field2>
+    </feed>
+    <feed>
+      <created-at type="dateTime">2024-08-13T09:54:07Z</created-at>
+      <entry-id type="integer">32</entry-id>
+      <field1>17.70000</field1>
+      <field2>1.30000</field2>
+    </feed>
+    <feed>
+      <created-at type="dateTime">2024-08-13T09:54:23Z</created-at>
+      <entry-id type="integer">33</entry-id>
+      <field1>6.20000</field1>
+      <field2>1.50000</field2>
+    </feed>
+    <feed>
+      <created-at type="dateTime">2024-08-13T09:54:39Z</created-at>
+      <entry-id type="integer">34</entry-id>
+      <field1>5.60000</field1>
+      <field2>1.40000</field2>
+    </feed>
+    <feed>
+      <created-at type="dateTime">2024-08-13T09:54:55Z</created-at>
+      <entry-id type="integer">35</entry-id>
+      <field1>5.70000</field1>
+      <field2>1.30000</field2>
+    </feed>
+    <feed>
+      <created-at type="dateTime">2024-08-13T09:55:11Z</created-at>
+      <entry-id type="integer">36</entry-id>
+      <field1>5.90000</field1>
+      <field2>1.30000</field2>
+    </feed>
+    <feed>
+      <created-at type="dateTime">2024-08-13T09:55:27Z</created-at>
+      <entry-id type="integer">37</entry-id>
+      <field1>6.00000</field1>
+      <field2>1.30000</field2>
+    </feed>
+    <feed>
+      <created-at type="dateTime">2024-08-13T09:55:43Z</created-at>
+      <entry-id type="integer">38</entry-id>
+      <field1>6.30000</field1>
+      <field2>1.30000</field2>
+    </feed>
+    <feed>
+      <created-at type="dateTime">2024-08-13T09:56:00Z</created-at>
+      <entry-id type="integer">39</entry-id>
+      <field1>6.40000</field1>
+      <field2>1.30000</field2>
+    </feed>
+    <feed>
+      <created-at type="dateTime">2024-08-13T09:56:17Z</created-at>
+      <entry-id type="integer">40</entry-id>
+      <field1>6.10000</field1>
+      <field2>1.20000</field2>
+    </feed>
+    <feed>
+      <created-at type="dateTime">2024-08-13T09:56:33Z</created-at>
+      <entry-id type="integer">41</entry-id>
+      <field1>6.30000</field1>
+      <field2>1.20000</field2>
+    </feed>
+    <feed>
+      <created-at type="dateTime">2024-08-13T09:56:49Z</created-at>
+      <entry-id type="integer">42</entry-id>
+      <field1>6.40000</field1>
+      <field2>1.20000</field2>
+    </feed>
+    <feed>
+      <created-at type="dateTime">2024-08-13T09:57:06Z</created-at>
+      <entry-id type="integer">43</entry-id>
+      <field1>7.10000</field1>
+      <field2>1.30000</field2>
+    </feed>
+    <feed>
+      <created-at type="dateTime">2024-08-13T09:57:22Z</created-at>
+      <entry-id type="integer">44</entry-id>
+      <field1>6.30000</field1>
+      <field2>1.30000</field2>
+    </feed>
+    <feed>
+      <created-at type="dateTime">2024-08-13T09:57:39Z</created-at>
+      <entry-id type="integer">45</entry-id>
+      <field1>6.20000</field1>
+      <field2>1.30000</field2>
+    </feed>
+    <feed>
+      <created-at type="dateTime">2024-08-13T09:57:55Z</created-at>
+      <entry-id type="integer">46</entry-id>
+      <field1>6.40000</field1>
+      <field2>1.20000</field2>
+    </feed>
+    <feed>
+      <created-at type="dateTime">2024-08-13T09:58:12Z</created-at>
+      <entry-id type="integer">47</entry-id>
+      <field1>6.50000</field1>
+      <field2>1.20000</field2>
+    </feed>
+    <feed>
+      <created-at type="dateTime">2024-08-13T09:58:27Z</created-at>
+      <entry-id type="integer">48</entry-id>
+      <field1>6.60000</field1>
+      <field2>1.20000</field2>
+    </feed>
+    <feed>
+      <created-at type="dateTime">2024-08-13T09:58:48Z</created-at>
+      <entry-id type="integer">49</entry-id>
+      <field1>6.80000</field1>
+      <field2>1.30000</field2>
+    </feed>
+    <feed>
+      <created-at type="dateTime">2024-08-13T09:59:04Z</created-at>
+      <entry-id type="integer">50</entry-id>
+      <field1>7.10000</field1>
+      <field2>1.20000</field2>
+    </feed>
+    <feed>
+      <created-at type="dateTime">2024-08-13T09:59:21Z</created-at>
+      <entry-id type="integer">51</entry-id>
+      <field1>6.70000</field1>
+      <field2>1.20000</field2>
+    </feed>
+    <feed>
+      <created-at type="dateTime">2024-08-13T10:00:12Z</created-at>
+      <entry-id type="integer">52</entry-id>
+      <field1>6.90000</field1>
+      <field2>1.20000</field2>
+    </feed>
+    <feed>
+      <created-at type="dateTime">2024-08-13T10:00:28Z</created-at>
+      <entry-id type="integer">53</entry-id>
+      <field1>7.20000</field1>
+      <field2>1.30000</field2>
+    </feed>
+  </feeds>
+</channel>
